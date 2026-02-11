@@ -1,6 +1,7 @@
 import './App.css';
 import About from './components/about/About';
 import Contact from './components/contact/Contact';
+import Effect from './components/Effect';
 import ExoProps from './components/ExoProps';
 import ExoState from './components/ExoState';
 import Home from './components/Home';
@@ -18,6 +19,7 @@ function App() {
      <ExoProps module1={12} module2={10} />
      <UseStateHook/>
      <ExoState/>
+     <Effect/>
     </div>
   );
 }

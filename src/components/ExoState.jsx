@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-
+//stocker et gerer l'etat initail d'un composant
 function ExoState() {
     const [col, setcol] = useState("red")
     const changerCol = () => {
@@ -17,5 +17,4 @@ function ExoState() {
    </>
   )
 }
-
 export default ExoState
