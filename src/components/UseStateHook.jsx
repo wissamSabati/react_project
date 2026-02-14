@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-
+//usestate pour gérer l'etat d'un composant : une variable d'état et une fonction pour la mettre à jour , le composant se re-render à chaque fois que l'état change
 function UseStateHook() {
     const [count, setcount] = useState(0)
     const incrémentation = () => {

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-//useeffect : gérer les effets de composant (gérer le rendu d'un composant : cycle de): appelle une API (fetch) , interaction avec le dom (addEventListener) , timer (setTimeout) ...
+//useeffect : gérer les effets de composant (gérer le rendu d'un composant : cycle de vie): appelle une API (fetch) , interaction avec le dom (addEventListener) , timer (setTimeout) ...
 
 function Effect() {
     // useEffect(() => {
@@ -8,7 +8,7 @@ function Effect() {
     //   return () => {
     //     //les fonctions de nettoyage : supprimer les eventListener , annuler les timers ...
     //   }
-    // }, [third])// tableau de dépendances : si une des dépendances change , le useEffect se réexécute remplace le did mount , , tableau vide : le useEffect s'exécute une seule fois au rendu de composant, pas de tableau: à chaque rendu du composant , le useEffect se réexécute
+    // }, [third])// tableau de dépendances : si une des dépendances change , le useEffect se réexécute remplace le did mount , , tableau vide : le useEffect s'exécute une seule fois au rendu de composant, pas de tableau: à chaque rendu du composant , le useEffect se réexécute (répition infinie)
     
 
 
